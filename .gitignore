@@ -1,0 +1,15 @@
+# Ignore compiled executables and libraries
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# Ignore large YOLO model files
+*.onnx
+
+# Ignore build folders
+bin/
+obj/
+x64/
+.vs/
+opencv/
